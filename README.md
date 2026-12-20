@@ -6,7 +6,7 @@
 
 **A practical guide to choosing a backlink generator tool, with [Backlink Titan](https://backlinktitan.net) as our top pick for automated link building.**
 
-[Website](https://backlinktitan.net) | [Features](https://backlinktitan.net/features.html) | [Pricing](https://backlinktitan.net/pricing.html) | [Manuals](https://backlinktitan.net/manuals.html)
+[Website](https://backlinktitan.net) | [Features](https://backlinktitan.net/features) | [Pricing](https://backlinktitan.net/pricing) | [Manuals](https://backlinktitan.net/manuals)
 
 </div>
 
